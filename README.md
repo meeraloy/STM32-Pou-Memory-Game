@@ -26,7 +26,7 @@ To play this game, connect your STM32 to the following components:
 | **🟡 Yellow LED** | `PB10` | Note G5 |
 | **🔴 Red LED** | `PB11` | Note C6 |
 | **🔊 Active Buzzer** | `PB8` | Plays all game melodies & button tones |
-| **📟 OLED Display** | `PB6` (SCL), `PB7` (SDA) | Bit-bang I2C connection for Pou's face |
+| **📟 OLED Display** | `PB6` (SCL), `PB7` (SDA) | Bit-bang I2C connection for  the face |
 | **🔘 Buttons (x4)** | `PA0` to `PA3` | Internal Pull-up inputs for player controls |
 
 ---
