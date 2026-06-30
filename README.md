@@ -1,12 +1,12 @@
-# 🕹️ Pou's Memory Melody Game (STM32 Bare-Metal) 🎶
 
-Welcome to **Pou's Memory Game**! This is a classic retro simon-says/memory game built entirely in bare-metal C for the **STM32F103** microcontroller. Watch Pou's cute face react on the OLED screen as you try to match his musical sequences! 
+
+Welcome to **simon says Memory Game**! This is a classic retro simon-says/memory game built entirely in bare-metal C for the **STM32F103** microcontroller. Watch Pou's cute face react on the OLED screen as you try to match his musical sequences! 
 
 ---
 
 ## ✨ Features
 
-* **🎛️ Animated Pou Face:** Pou sleeps, sings along with the notes, concentrates hard during your turn, and gets deeply sad if you lose!
+* **🎛️ Animated :** cute sleepy face , sings along with the notes, concentrates hard during your turn, and gets deeply sad if you lose!
 * **🎵 Iconic Soundtracks:** Starts with a custom **Super Mario Intro** melody to kick off the party!
 * **👾 Progressive Difficulty:** The further you go, the longer the melody sequence gets, and the faster Pou sings!
 * **🎉 Party Mode:** Flashes all LEDs and plays a happy celebration track when you perfectly clear a level.
