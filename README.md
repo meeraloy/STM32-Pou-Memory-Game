@@ -1,6 +1,6 @@
 
 
-Welcome to **simon says Memory Game**! This is a classic retro simon-says/memory game built entirely in bare-metal C for the **STM32F103** microcontroller. Watch Pou's cute face react on the OLED screen as you try to match his musical sequences! 
+Welcome to **simon says Memory Game**! This is a classic retro simon-says/memory game built entirely in bare-metal C for the **STM32F103** microcontroller. Watch cute  face react on the OLED screen as you try to match his musical sequences! 
 
 ---
 
@@ -8,7 +8,7 @@ Welcome to **simon says Memory Game**! This is a classic retro simon-says/memory
 
 * **🎛️ Animated :** cute sleepy face , sings along with the notes, concentrates hard during your turn, and gets deeply sad if you lose!
 * **🎵 Iconic Soundtracks:** Starts with a custom **Super Mario Intro** melody to kick off the party!
-* **👾 Progressive Difficulty:** The further you go, the longer the melody sequence gets, and the faster Pou sings!
+* **👾 Progressive Difficulty:** The further you go, the longer the melody sequence gets, and the faster cute face sings!
 * **🎉 Party Mode:** Flashes all LEDs and plays a happy celebration track when you perfectly clear a level.
 * **😢 Heartbreaking Defeat:** Plays a slow, dramatic sadness song when you hit the wrong button.
 * **🏆 High Score Tracker:** Tracks your highest level right on the screen.
@@ -33,10 +33,10 @@ To play this game, connect your STM32 to the following components:
 
 ## 🎮 How to Play
 
-1. **Press the Start Button** (`PA0`) to wake Pou up and listen to the Mario intro theme!
-2. **Watch & Listen:** Pou will sing a sequence of notes and light up the matching LEDs.
-3. **Copy Pou:** Press the buttons to copy the exact same melody. Every button press gives instant audio and visual feedback!
-4. **Win or Reset:** Get it right, and it's **Party Time**! Get it wrong, and Pou cries while resetting your current level. Try to beat your High Score! 🚀
+1. **Press the Start Button** (`PA0`) to wake the cute face up and listen to the Mario intro theme!
+2. **Watch & Listen:** the cute face  will sing a sequence of notes and light up the matching LEDs.
+3. **Copy the cute face:** Press the buttons to copy the exact same melody. Every button press gives instant audio and visual feedback!
+4. **Win or Reset:** Get it right, and it's **Party Time**! Get it wrong, and the cute face cries while resetting your current level. Try to beat your High Score! 🚀
 
 ---
 
