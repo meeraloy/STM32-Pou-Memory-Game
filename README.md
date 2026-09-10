@@ -1,3 +1,4 @@
+https://youtu.be/yQum5iMmtxE?list=LL you can check out the demonstration video here
 
 
 Welcome to **simon says Memory Game**! This is a classic retro simon-says/memory game built entirely in bare-metal C for the **STM32F103** microcontroller. Watch cute  face react on the OLED screen as you try to match his musical sequences! 
